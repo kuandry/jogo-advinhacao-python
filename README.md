@@ -5,11 +5,12 @@ Um jogo simples e interativo em Python para praticar conceitos básicos de progr
 ---
 
 ## Integrantes do Grupo
-- Douglas da Silva Santos  
-- Fernanda Feitosa Simões Santos  
-- Natam dos Santos Silva  
-- Nicholas Borba Batista
-- Luis Fylipe Lopes da Silva  
+- [Douglas da Silva Santos](https://github.com/kuandry)  
+- [Fernanda Feitosa Simões Santos](https://github.com/Feehf)  
+- [Natam dos Santos Silva](https://github.com/natamdossantos6-gif)  
+- [Nicholas Borba Batista](https://github.com/nicholasborba)  
+- [Luis Fylipe Lopes da Silva](https://github.com/felphs1003)  
+
 
 ---
 
