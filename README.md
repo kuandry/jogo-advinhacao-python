@@ -22,25 +22,15 @@ O programa fornece feedback imediato no terminal para orientar o jogador até qu
 ---
 
 ## Pré-requisitos
-Para rodar este projeto, é necessário ter o **Python 3.x** instalado em sua máquina.  
+Para rodar este projeto, necessário ter o **Python 3.x** instalado em sua máquina, o que estou usando no momento é o **3.14.3**.
 Para verificar se você já possui o Python instalado, abra o terminal e digite:
 
 ```bash
 python --version
 ```
-## Pr-requisitos
-
 ### Python
 
-Para rodar este projeto, necessário ter o **Python 3.x** instalado em sua máquina, o que estou usando no momento é o **3.14.3**.
-
- **[Download Python](https://www.python.org/downloads/)**
-
-Para verificar se você já possui o Python instalado, abra o terminal e execute:
-
-```bash
-python --version
-```
+**[Download Python](https://www.python.org/downloads/)**
 
 ### Extensões Recomendadas (VS Code)
 
