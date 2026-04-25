@@ -9,7 +9,8 @@ Um jogo simples e interativo em Python para praticar conceitos básicos de progr
 - [Fernanda Feitosa Simões Santos](https://github.com/Feehf)  
 - [Natam dos Santos Silva](https://github.com/natamdossantos6-gif)  
 - [Nicholas Borba Batista](https://github.com/nicholasborba)  
-- [Luis Fylipe Lopes da Silva](https://github.com/felphs1003)  
+- [Luis Fylipe Lopes da Silva](https://github.com/felphs1003)
+- [Kauã Victor Ferreira Menezes](https://github.com/kaua-menezes-dev)  
 
 
 ---
